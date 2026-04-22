@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-04-22T00:00:00Z",
+  "providers": {
+    "anicrush": {
+      "enabled": false,
+      "baseUrl": "https://anicrush.to",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; Android TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "headers": {
+        "Referer": "https://anicrush.to/"
+      },
+      "endpoints": {
+        "search": "/ajax/search?keyword={query}",
+        "details": "/ajax/movie/details?id={id}",
+        "episodes": "/ajax/movie/episodes?id={id}",
+        "sources": "/ajax/movie/sources?episodeId={episodeId}"
+      },
+      "selectors": {
+        "searchResultCard": ".flw-item",
+        "searchResultTitle": ".film-name a",
+        "searchResultId": "data-id",
+        "searchResultPoster": "img.film-poster-img",
+        "episodeList": ".ss-list .ssl-item"
+      }
+    },
+    "fmovies": {
+      "enabled": false,
+      "baseUrl": "https://ww4.fmovies.co",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; Android TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "headers": {
+        "Referer": "https://ww4.fmovies.co/"
+      },
+      "endpoints": {
+        "search": "/search/{query}",
+        "details": "/film/{slug}"
+      },
+      "selectors": {
+        "searchResultCard": ".movies-list .item",
+        "searchResultTitle": ".name a",
+        "searchResultPoster": ".poster img",
+        "episodeList": ".episodes li a"
+      }
+    }
+  }
+}
